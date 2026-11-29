@@ -1,0 +1,56 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE and workspace
+.idea/
+.vscode/
+*.code-workspace
+.fleet/
+
+# Binary and large media
+*.pdf
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.dmg
+*.iso
+*.mp4
+*.mov
+*.mp3
+*.wav
+
+# Cache and build
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Runtime and logs
+*.log
+logs/
+tmp/
+temp/
+
+# Local folders
+venv/
+.venv/
+vendor/
+.vendor/
+archive/
+.archive/
+.trash/
